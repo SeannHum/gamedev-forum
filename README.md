@@ -4,3 +4,4 @@ A simple web forum project for game developers to upload questions based on the 
 # AI Usage (Claude)
 |Purpose|Example|
 |-------|-------|
+| Learning concepts | Explaining REST, MVC and relational databases; choosing learning resources and an editor |
