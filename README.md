@@ -13,3 +13,4 @@ Summary: -
 | 7 Dec | Learning | Explained how to derive tables, keys and relationships from user stories |
 | 7 Dec | Planning | Review of my draft posts/comments tables |
 | 7 Dec | Planning | Review of my users/topics tables |
+| 7 Dec | Planning | Review of revised write-up; suggested the description wording, which I rewrote |
