@@ -7,3 +7,4 @@ Summary: -
 |------|---------|---------|
 | 7 Dec | Learning | Explained frontend/backend, MVC, REST, relational DBs |
 | 7 Dec | Tooling | Recommended VS Code and learning resources |
+| 7 Dec | Planning | Feedback on user types and user-story format for the mid submission; I wrote the stories myself |
