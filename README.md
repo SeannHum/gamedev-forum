@@ -2,6 +2,7 @@
 A simple web forum project for game developers to upload questions based on the platform they use.
 
 # AI Usage (Claude)
-|Purpose|Example|
-|-------|-------|
-| Learning concepts | Explaining REST, MVC and relational databases; choosing learning resources and an editor |
+| Date | Purpose | Details |
+|------|---------|---------|
+| 7 Dec | Learning | Explained frontend/backend, MVC, REST, relational DBs |
+| 7 Dec | Tooling | Recommended VS Code and learning resources |
