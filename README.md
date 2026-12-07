@@ -1,5 +1,5 @@
 # gamedev-forum
-A simple web forum project for game developers to ask questions, look for advice, and find fellow developers based on the platform they use.
+A simple web forum project for game developers to ask questions and look for advice based on the platform they use.
 
 # AI Usage (Claude)
 Summary: -
